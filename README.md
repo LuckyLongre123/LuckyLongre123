@@ -1,166 +1,117 @@
 # Lucky Longre
-
+ 
 **Full Stack Developer** · New Delhi, India
-
-I build software for real users — from a fee management system for a 30-year-old NGO serving 100+ slum children, to a production-grade AI blogging platform, to an AI pipeline that finished **top 15 out of 3,500+ teams** at HackFest 2.0 by GDG New Delhi.
-
-Currently pursuing B.Voc Software Development at Ramanujan College, University of Delhi (2024–2028). Selected **Contributor** for **GirlScript Summer of Code (GSSoC) 2026** — Open-Source Track.
-
----
-
-## Social & Stats
-
+ 
+I build web applications from UI to database, including [CodePrism](https://code-prism.vercel.app), a visual DSA debugger, and [DigiRoute](https://digiroute.antideploy.com), a doorstep navigation platform built in a team of 4.
+ 
+B.Voc Software Development at Ramanujan College, University of Delhi (2024–2027). Selected **Contributor**, GirlScript Summer of Code (GSSoC) 2026, Open-Source Track.
+ 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Profile-blue?logo=linkedin&style=for-the-badge)](https://www.linkedin.com/in/lucky-longre/)
 [![LeetCode](https://img.shields.io/badge/LeetCode-Profile-orange?logo=leetcode&style=for-the-badge)](https://leetcode.com/u/LuckyLongre)
-
-## Live Stats
-
-![GitHub Stats](https://ghchart.rshah.org/LuckyLongre123)
-
+ 
 ---
-
-## Projects
-
-### DevPostS Pro — AI-Powered Blogging Platform
-> Full Stack · Production-Grade · Solo Project
-
-A professional blogging platform built with Next.js 16 (App Router) featuring AI-powered content enhancement, role-based access control, and a full admin dashboard — built to be fast, SEO-optimized, and distraction-free.
-
-- Full-stack app across 15,000+ lines of code: 18 REST API routes, 78 React components, 4 database models
-- AI content enhancement via Google Gemini, with per-user daily token quotas
-- JWT authentication (HttpOnly cookies) with role-based access control, bcrypt hashing, and Zod validation on every input
-- Cloudinary-backed image uploads, admin dashboard with optimistic UI updates, and 100% SEO coverage (dynamic sitemap, OpenGraph, JSON-LD)
-
-**Stack:** Next.js 16 · React 19 · TypeScript · PostgreSQL · Prisma · Tailwind CSS v4 · Google Gemini API · Cloudinary
-
-[Live Demo](https://devposts-pro.vercel.app) · [GitHub](https://github.com/LuckyLongre123/devposts-pro)
-
----
-
-### Anvaya.AI — AI-Powered BRD Generation Platform
-> Top 15 · HackFest 2.0 by GDG New Delhi · 3,500+ teams
-
-A 6-stage AI pipeline that ingests raw project files, maps stakeholders, extracts facts with source attribution, detects contradictions across sources, and generates a complete Business Requirements Document using Google Gemini API.
-
-- Built the full frontend in React 19 + Vite + TailwindCSS with step-by-step pipeline UI and PDF export
-- Backend: Node.js + TypeScript + Express + Prisma ORM on MongoDB
-- Designed 5 linked collections (User → Project → Fact → Contradiction → Resolution) — fully resumable pipeline
-- Multi-file upload (up to 10 files), JWT auth, Zod validation, Helmet + CORS security
-
-**Stack:** React 19 · TypeScript · Node.js · Express · MongoDB · Prisma · Google Gemini API · TailwindCSS
-
+ 
+## Featured Projects
+ 
+### CodePrism: Time-Travel Visual Debugger for DSA
+- Scrub through up to 1,000 execution frames across 29 runnable Fast & Slow Pointer, Array and Kadane problems
+- Client-side execution engine: Babel AST instrumentation, JS Proxy tracking and a Web Worker sandbox with a 2000ms timeout
+ 
+**Stack:** Next.js 16 · React 19 · TypeScript · Monaco Editor · React Flow · Zustand · Upstash Redis
+ 
+[Live Demo](https://code-prism.vercel.app) · [GitHub](https://github.com/LuckyLongre123/code-prism)
+ 
+### DigiRoute: Doorstep Navigation & Digital Address Platform
+> Team of 4
+ 
+- Offline 4m × 4m DIGIPIN geocoding and Mappls vector maps with Leaflet/OSM fallback
+- 5-step address creation with live-camera doorway capture, EXIF stripping, printable QR plaques and a JWT-protected admin portal
+ 
+**Stack:** Next.js 16 · TypeScript · PostgreSQL · Prisma · Dexie.js · Cloudinary · Mappls · Leaflet
+ 
+[Live Demo](https://digiroute.antideploy.com) · [GitHub](https://github.com/LuckyLongre123/digiroute)
+ 
+### Anvaya.AI: AI-Powered BRD Generation Platform
+> Top 15 of 3,500+ teams, HackFest 2.0 (GDG Cloud New Delhi) · Team of 3
+ 
+- A 6-stage Gemini pipeline that maps stakeholders, extracts facts, finds contradictions and generates a Business Requirements Document
+- I built the React 19 frontend: multi-file upload (up to 10 files), step-by-step pipeline UI and PDF export
+ 
+**Stack:** React 19 · Node.js · Express · MongoDB · Prisma · Google Gemini API · Tailwind CSS
+ 
 [Live Demo](https://anvaya-ai-team-ramanujan.vercel.app) · [GitHub](https://github.com/kushkumarkashyap7280/Anvaya.AI-TeamRamanujan)
-
----
-
-### SWATI — Student Fee Management (NGO Client Project)
-> Freelance · Built for SWATI NGO, Delhi · Supported by CRY America
-
-SWATI has been running education and welfare programs in Delhi's bastis since 1990. I built their first digital fee tracking tool — replacing manual paper records for 100+ students with a browser-based system that works offline, requires no server, and exports data to Excel.
-
-- Monthly fee breakdown: paid / partial / pending / overdue with carry-forward logic
-- Excel export/import via SheetJS — 3-sheet workbook (Students, PaymentHistory, Summary)
-- Full CRUD: add, edit, delete students, record payments, view payment history
-- Dashboard KPIs: total students, fees collected, fees pending, total revenue
-
-**Stack:** HTML5 · CSS3 · JavaScript · SheetJS
-
+ 
+### DevPosts Pro: AI-Powered Blogging Platform
+> Solo project
+ 
+- 18 REST API routes, 78 React components and 4 database models
+- Gemini-powered content enhancement with per-user daily token quotas
+- JWT auth in HttpOnly cookies, role-based access, bcrypt hashing and Zod validation
+ 
+**Stack:** Next.js 16 · React 19 · TypeScript · PostgreSQL · Prisma · Tailwind CSS v4 · Cloudinary
+ 
+[Live Demo](https://devposts-pro.vercel.app) · [GitHub](https://github.com/LuckyLongre123/devposts-pro)
+ 
+### SWATI: Student Fee Management
+> Volunteer client project for SWATI NGO, Delhi (Jul–Aug 2025)
+ 
+- Browser-only fee tracking for an NGO with 100+ students and 10+ staff
+- Partial and advance payments, automatic remaining-fee calculation and 24-hour auto-backups
+- Excel/JSON import and 3-sheet Excel export with SheetJS
+ 
+**Stack:** HTML5 · CSS3 · JavaScript · LocalStorage · SheetJS
+ 
 [GitHub](https://github.com/Sem1-LuckyLongre/SWATI-Fee-Management)
-
+ 
 ---
-
-### EduShare — Educational Notes Sharing Platform
-> Live Deployed · Full Stack · Solo Project
-
-A notes-sharing platform for students and teachers across colleges — live and handling real file uploads.
-
-- 7-table normalized MySQL schema with CASCADE DELETE and indexed foreign keys
-- Role-based access: Student / Teacher / Admin with admin approval workflow
-- File upload with server-side validation (PDF, DOC, DOCX, TXT, PPT, PPTX · 10MB max)
-- Security: SQL injection prevention via prepared statements, XSS protection, session management
-- Multi-parameter search with semester, college, subject, and tag filters + pagination
-
-**Stack:** PHP · MySQL · JavaScript · Bootstrap · jQuery
-
-[Live](https://edushare.onrender.com/) · [GitHub](https://github.com/LuckyLongre123/Edushare)
-
+ 
+## Other Projects
+ 
+| Project | What it is | Stack | Links |
+|---|---|---|---|
+| EduShare | Notes sharing with Student, Teacher and Admin roles | PHP, MySQL, jQuery, Bootstrap | [Live](https://edushare.onrender.com/) · [Code](https://github.com/LuckyLongre123/Edushare) |
+| ShadowXHub | Server-rendered social blogging platform | Node.js, Express, MongoDB, EJS | [Live](https://shadowxhub.onrender.com/) · [Code](https://github.com/LuckyLongre123/ShadowXHub) |
+| ShadowX | Developer portfolio with dark/light mode | React, Vite | [Live](https://shadowx-frontend.onrender.com) · [Code](https://github.com/Sem1-LuckyLongre/ShadowX) |
+ 
 ---
-
-### ShadowXHub — Social Blogging Platform
-> Live Deployed · Full Stack · Solo Project
-
-A server-rendered social platform with a global post feed — built with zero frontend framework dependencies.
-
-- MVC architecture with pure server-side rendering (Express + EJS)
-- Session-based authentication and route guards
-- Global post feed shared across all users
-
-**Stack:** Node.js · Express · MongoDB · EJS · JavaScript
-
-[Live](https://shadowxhub.onrender.com/) · [GitHub](https://github.com/LuckyLongre123/ShadowXHub)
-
----
-
-### ShadowX — Developer Portfolio
-> Live Deployed · React + Vite
-
-Personal portfolio with dark/light mode via React Context API, 10+ modular components, responsive layout, and functional contact form.
-
-**Stack:** React · Vite · CSS3 · React Context API · React Router
-
-[Live](https://shadowx-frontend.onrender.com) · [GitHub](https://github.com/Sem1-LuckyLongre/ShadowX)
-
----
-
+ 
 ## Achievements
-
-- 🏆 **Top 15 Semi-Finalist** — HackFest 2.0 by GDG New Delhi (3,500+ teams)
-- 🚀 **Selected Contributor** — GirlScript Summer of Code (GSSoC) 2026, Open-Source Track
-- 🧩 **100+ DSA problems** solved on LeetCode
-- 🛠️ **5 full-stack apps** shipped independently across LAMP, MERN, and Next.js/AI-integrated stacks
-
+ 
+- 🏆 Top 15 Semi-Finalist, HackFest 2.0 by GDG Cloud New Delhi (3,500+ teams)
+- 🚀 Selected Contributor, GSSoC 2026 (Open-Source Track)
+- 🧩 130+ DSA problems solved on LeetCode
+ 
 ---
-
+ 
 ## Tech Stack
-
-### Frontend
+ 
+**Frontend**
+ 
 ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
 ![Next.js](https://img.shields.io/badge/Next.js-black?style=for-the-badge&logo=next.js&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
 ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white)
-
-### Backend
+ 
+**Backend & Databases**
+ 
 ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white)
 ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB)
 ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white)
-
-### Databases
 ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/postgresql-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white)
 ![MySQL](https://img.shields.io/badge/mysql-%2300f.svg?style=for-the-badge&logo=mysql&logoColor=white)
-
-### Tools & APIs
+ 
+**Tools**
+ 
 ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
 ![Prisma](https://img.shields.io/badge/Prisma-3982CE?style=for-the-badge&logo=Prisma&logoColor=white)
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-![VSCode](https://img.shields.io/badge/VSCode-0078D4?style=for-the-badge&logo=visual%20studio%20code&logoColor=white)
-![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white)
 ![Vercel](https://img.shields.io/badge/Vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white)
-![Google Gemini](https://img.shields.io/badge/Google%20Gemini-8E75B2?style=for-the-badge&logo=google&logoColor=white)
-
+ 
 ---
-
-## Education
-
-**B.Voc Software Development** Ramanujan College, University of Delhi · 2024–2028
-
----
-
+ 
 ## Connect
-
+ 
 [Portfolio](https://lucky-longre.onrender.com) · [LinkedIn](https://www.linkedin.com/in/lucky-longre/) · [LeetCode](https://leetcode.com/u/LuckyLongre) · officialluckylongre@gmail.com
+ 
